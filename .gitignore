@@ -1,0 +1,46 @@
+# 依赖
+node_modules/
+vendor/
+bower_components/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# 构建产物
+dist/
+build/
+out/
+target/
+*.egg-info/
+
+# 缓存与日志
+.cache/
+.temp/
+tmp/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# 编辑器与系统
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 其他
+*.local
+coverage/
